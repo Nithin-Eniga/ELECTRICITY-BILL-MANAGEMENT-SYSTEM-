@@ -7,17 +7,11 @@ A console-based Python application to manage customers, meter readings, electric
 ## 1. Project Information
 
 ### Project Title
-Electricity Bill Management System
+Electricity Bill Management System.
 
-### Team Members
-
-| Name | Roll No. / ID | Role |
-|---|---|---|
-| _Member 1 name_ | _ID_ | _e.g. Team Lead_ |
-| _Member 2 name_ | _ID_ | _e.g. Developer_ |
-| _Member 3 name_ | _ID_ | _e.g. Tester_ |
-
-_(Replace the rows above with your actual team details.)_
+### TEAM MEMBER
+NAME-E.NITHINDAR REDDDY
+ID--CGH4508
 
 ### Problem Statement
 An electricity provider needs an application to manage customers, meter readings, electricity consumption and bills. The system must calculate each bill from the units consumed according to predefined billing rules.
