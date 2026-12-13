@@ -348,4 +348,3 @@ Paid bills      : 1
 Pending bills   : 0
 ```
 
-_(Add screenshots of your own run here, for example: `![Bill output](screenshots/bill.png)`.)_
